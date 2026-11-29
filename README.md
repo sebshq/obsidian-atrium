@@ -50,7 +50,7 @@ Atrium has 21 modules. Each name links to its page in the guide.
 <td width="33%" valign="top"><a href="https://atrium-md.com/files"><img src="https://raw.githubusercontent.com/sebshq/obsidian-atrium/main/assets/modules/files.jpg" alt="The Files card"></a><br><b><a href="https://atrium-md.com/files">Files</a></b><br>A folder of your vault, run from the keys.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://atrium-md.com/music"><img src="https://raw.githubusercontent.com/sebshq/obsidian-atrium/main/assets/modules/music.jpg" alt="The Music card"></a><br><b><a href="https://atrium-md.com/music">Music</a></b> ●<br>Your own music files and YouTube links, with lyrics and playlists.</td>
+<td width="33%" valign="top"><a href="https://atrium-md.com/music"><img src="https://raw.githubusercontent.com/sebshq/obsidian-atrium/main/assets/modules/music.jpg" alt="The Music card"></a><br><b><a href="https://atrium-md.com/music">Music</a></b> ●<br>Your own music files, YouTube links and internet radio, with lyrics and playlists.</td>
 <td width="33%" valign="top"><a href="https://atrium-md.com/podcasts"><img src="https://raw.githubusercontent.com/sebshq/obsidian-atrium/main/assets/modules/podcasts.jpg" alt="The Podcasts card"></a><br><b><a href="https://atrium-md.com/podcasts">Podcasts</a></b> ●<br>Shows and episodes, where you left off.</td>
 <td width="33%" valign="top"><a href="https://atrium-md.com/recorder"><img src="https://raw.githubusercontent.com/sebshq/obsidian-atrium/main/assets/modules/recorder.jpg" alt="The Recorder card"></a><br><b><a href="https://atrium-md.com/recorder">Recorder</a></b> ●<br>Record, dictate, speak a command.</td>
 </tr>
@@ -67,6 +67,20 @@ Atrium has 21 modules. Each name links to its page in the guide.
 </table>
 
 Modules marked ● are part of [Atrium Complete](https://atrium-md.com/atrium-complete).
+
+## Network use
+
+Atrium works offline. These features reach the internet when you use them, and send only what the request needs:
+
+- **Weather** asks [Open-Meteo](https://open-meteo.com) for the forecast and finds places through Open-Meteo's geocoding and [Nominatim](https://nominatim.openstreetmap.org).
+- **Music** finds internet radio stations through [Radio Browser](https://www.radio-browser.info), plays the stations and web links you choose, and plays YouTube links through YouTube's player.
+- **Podcasts** finds shows through [Podverse](https://podverse.fm) and reads the feeds you subscribe to.
+- **Backgrounds** search Wikipedia and Wikimedia Commons, and download the pictures you pick.
+- **Web page** cards load the pages you open in them, and search the web with DuckDuckGo unless Obsidian's Web viewer names another engine.
+- **The tutorial** plays a LibriVox recording from the Internet Archive and subscribes to two NASA podcast feeds.
+- **Importing a workspace** from a link on atrium-md.com downloads that workspace's file.
+- **Atrium Complete** checks your license key with [Polar](https://polar.sh), once on each device.
+- **Helpers** (macOS) download once per version from this repository's GitHub releases; see below.
 
 ## Programs Atrium runs
 
