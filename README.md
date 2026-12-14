@@ -52,7 +52,7 @@ Atrium has 21 modules. Each name links to its page in the guide.
 <tr>
 <td width="33%" valign="top"><a href="https://atrium-md.com/music"><img src="https://raw.githubusercontent.com/sebshq/obsidian-atrium/main/assets/modules/music.jpg" alt="The Music card"></a><br><b><a href="https://atrium-md.com/music">Music</a></b> ●<br>Your own music files, YouTube links and internet radio, with lyrics and playlists.</td>
 <td width="33%" valign="top"><a href="https://atrium-md.com/podcasts"><img src="https://raw.githubusercontent.com/sebshq/obsidian-atrium/main/assets/modules/podcasts.jpg" alt="The Podcasts card"></a><br><b><a href="https://atrium-md.com/podcasts">Podcasts</a></b> ●<br>Shows and episodes, where you left off.</td>
-<td width="33%" valign="top"><a href="https://atrium-md.com/recorder"><img src="https://raw.githubusercontent.com/sebshq/obsidian-atrium/main/assets/modules/recorder.jpg" alt="The Recorder card"></a><br><b><a href="https://atrium-md.com/recorder">Recorder</a></b> ●<br>Record, dictate, speak a command.</td>
+<td width="33%" valign="top"><a href="https://atrium-md.com/recorder"><img src="https://raw.githubusercontent.com/sebshq/obsidian-atrium/main/assets/modules/recorder.jpg" alt="The Recorder card"></a><br><b><a href="https://atrium-md.com/recorder">Recorder</a></b> ●<br>Record, dictate, or speak to Atrium from anywhere.</td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://atrium-md.com/terminal"><img src="https://raw.githubusercontent.com/sebshq/obsidian-atrium/main/assets/modules/terminal.jpg" alt="The Terminal card"></a><br><b><a href="https://atrium-md.com/terminal">Terminal</a></b> ●<br>A real shell, in a card.</td>
