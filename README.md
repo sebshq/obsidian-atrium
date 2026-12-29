@@ -75,7 +75,12 @@ Atrium works offline. These features reach the internet when you use them, and s
 - **Weather** asks [Open-Meteo](https://open-meteo.com) for the forecast and finds places through Open-Meteo's geocoding and [Nominatim](https://nominatim.openstreetmap.org).
 - **Music** finds internet radio stations through [Radio Browser](https://www.radio-browser.info), plays the stations and web links you choose, and plays YouTube links through YouTube's player.
 - **Podcasts** finds shows through [Podverse](https://podverse.fm) and reads the feeds you subscribe to.
-- **Backgrounds** search Wikipedia and Wikimedia Commons, and download the pictures you pick.
+- **Backgrounds** search Wikipedia, Wikimedia Commons and The Met, and download the pictures you pick.
+- **News** asks Wikipedia's feed for the day shown, and fetches the feeds listed in your feeds note.
+- **Wikipedia** cards send what you search for to Wikipedia, and load the articles you open.
+- **Reading aloud** stays on your computer with the Mac's voices and Kokoro, whose voice model downloads once from [Hugging Face](https://huggingface.co) and its engine from jsDelivr. A speech service, such as [ElevenLabs](https://elevenlabs.io), [OpenAI](https://openai.com) or one you run, receives the text it reads, with your key, and only if you choose one.
+- **Map** loads the map from [OpenFreeMap](https://openfreemap.org) and routes from OpenStreetMap's Valhalla server. Searching for a place, checking in and adding a place to an expense ask Nominatim.
+- **Search** downloads [Tesseract](https://github.com/naptha/tesseract.js) once from jsDelivr, to read the text in pictures on Windows and Linux.
 - **Web page** cards load the pages you open in them, and search the web with DuckDuckGo unless Obsidian's Web viewer names another engine.
 - **The tutorial** plays a LibriVox recording from the Internet Archive and subscribes to two NASA podcast feeds.
 - **Importing a workspace** from a link on atrium-md.com downloads that workspace's file.
@@ -84,10 +89,11 @@ Atrium works offline. These features reach the internet when you use them, and s
 
 ## Programs Atrium runs
 
-On desktop, three cards start other programs on your computer through Node's `child_process`. To show only what works on your computer, Atrium first checks which of these programs are installed, with `/bin/sh`.
+On desktop, these features start other programs on your computer through Node's `child_process`. To show only what works on your computer, Atrium first checks which of these programs are installed, with `/bin/sh`.
 
 - **Terminal** runs your shell in the card, through Python 3 or `expect`.
 - **Calendar events** (macOS) read and edit the Calendar app's events through `atrium-calendar`, a small helper, each time a card shows them. Without it, Atrium reads events from icalBuddy if you have it installed.
 - **Dictation and spoken commands** (macOS) turn speech into text through `atrium-speech`, a small helper using Apple's speech recognition. A spoken command can ask Claude Code, in a terminal card, if you turn that on.
+- **The Mac's voices, text in pictures and your location** (macOS) use three more small helpers: `atrium-voice` to read aloud, `atrium-ocr` for Search, and Atrium Location to check in.
 
-Both helpers are built from the Swift source in [`helper/`](helper) and attached to each GitHub release. On a Mac, Atrium downloads them from GitHub once per version into its plugin folder and marks them executable with `chmod`.
+The helpers are built from the Swift source in [`helper/`](helper) and attached to each GitHub release. On a Mac, Atrium downloads them from GitHub once per version into its plugin folder and marks them executable with `chmod`.
